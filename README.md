@@ -1,5 +1,7 @@
 # 🎉 vesper-memory - Enhance Your AI's Memory
 
+[![SafeSkill 60/100](https://img.shields.io/badge/SafeSkill-60%2F100_Use%20with%20Caution-orange)](https://safeskill.dev/scan/oculusnoob-vesper-memory)
+
 ## 🚀 Getting Started
 
 Welcome to **vesper-memory**! This intelligent memory system boosts AI capabilities with features like semantic search, knowledge graphs, and multi-hop reasoning. It runs quickly, with a response time under 200ms and high accuracy. Setting it up on your local machine is simple using Docker.
